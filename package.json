@@ -1,0 +1,10 @@
+{
+  "name": "web-izbiken",
+  "version": "1.0.0",
+  "description": "Website Company Profile PT Izbiken Matahari Abadi (izbiken)",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/dev-server.js",
+    "dev": "node scripts/dev-server.js"
+  }
+}
